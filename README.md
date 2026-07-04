@@ -29,8 +29,3 @@ Both algorithms guarantee the optimal path on a graph with non-negative edge wei
 pip install networkx matplotlib
 jupyter notebook Shortest_Path_Finder.ipynb
 ```
-
-## Roadmap
-- [ ] Let the user define a custom graph instead of the hardcoded sample
-- [ ] Add more algorithms for comparison (Bellman-Ford, Greedy Best-First)
-- [ ] Log and chart nodes-expanded across multiple start/goal pairs to show the efficiency gap more clearly
